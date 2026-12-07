@@ -1,0 +1,16 @@
+.env
+*.log
+logs/
+*.db
+__pycache__/
+*.bak
+node_modules/
+.venv/
+build_client/
+결과/
+_백업/
+_보관/
+exam_emr_mapping.csv
+*.xlsx
+*.exe
+schema_map.json

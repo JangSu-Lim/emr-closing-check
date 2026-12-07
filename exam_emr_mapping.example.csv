@@ -1,0 +1,18 @@
+exam_device,billing_code,billing_name,fee_type,exclude_flag,exclude_reason
+3D OCT,K9007,OCT 검사(예시),유료,,
+3D OCT,EZ902,OCT 판독(예시),유료,,
+3D OCT,E9002,OCT 추가 검사(예시),유료,,
+3D OCT,FREE82,OCT 무료(예시),무료,,
+Cirrus OCT,K9007,OCT 검사(예시),유료,,
+Cirrus OCT,EZ902,OCT 판독(예시),유료,,
+Pentacam HR,FREE84,각막지형 무료(예시),무료,,
+Topo,EZ901,각막지형 검사(예시),유료,,
+Optomap,E9003,광각 안저 촬영(예시),유료,,
+AL-SCAN,FREE97,안축장 측정 무료(예시),무료,,
+AL-SCAN,K9006,안축장 측정(예시),유료,,
+Slitlamp,E9001,세극등 검사(예시),유료,,
+Slitlamp,FREE83,세극등 무료(예시),무료,,
+OPD-SCAN3,FREE99,굴절 분석 무료(예시),무료,,
+K5M,E9006,눈물막 검사(예시),유료,,
+해당없음,X9999,검사와 무관한 진료비(예시),유료,Y,검사 장비 없음
+EXAMPLE-DEVICE,,,,Y,수납코드 미입력 장비
